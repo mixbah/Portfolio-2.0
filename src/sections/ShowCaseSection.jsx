@@ -61,8 +61,8 @@ const ShowCaseSection = () => {
                         <h2>Drag and Drop for Quick Summary</h2>
                     </div>
                     <div className='project' ref={project3Ref}>
-                        <div className='image-wrapper bg-[#ffff]'>
-                            <a href=""><img src="/images/project3.png" alt="AI Interview Platform" />
+                        <div className='image-wrapper bg-[#ffff] '>
+                            <a href=""><img src="/images/Project3.png" alt="AI Interview Platform" />
                             </a>
                         </div>
                         <h2>AI Interview Platform</h2>
